@@ -1,4 +1,5 @@
 from flask import Flask, request, redirect, url_for, session, render_template, flash , jsonify,abort
+from werkzeug.middleware.proxy_fix import ProxyFix
 import atexit
 import psycopg2
 from psycopg2.pool import ThreadedConnectionPool
