@@ -605,10 +605,6 @@ def replace_image(new_file, old_url, old_public_id, folder="images"):
 
 @app.route('/shop_dash', methods=['POST','GET'])
 def shop_dashboard():
-
-    if 'account_id' not in session:
-        return redirect(url_for('sign'))
-
     username=session['username']
     account_id=session['account_id']
     email=session['email']
